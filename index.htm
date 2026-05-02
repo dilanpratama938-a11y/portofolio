@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilan Pratama Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Great+Vibes&family=Inter:wght@400&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Inter', sans-serif;
+            background-color: #8b836d; /* Warna dasar sesuai gambar */
+            overflow-x: hidden;
+        }
+
+        /* Container Utama */
+        .slide-one {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+            /* Ganti 'background-image' nanti di sini */
+            background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://drive.google.com/file/d/1cKAbvKGKRavZ7AsviWNisH0e5Uf5CT51/view?usp=drivesdk'); 
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 40px 25px;
+            color: #f1d34d; /* Warna kuning sesuai gambar */
+            text-transform: uppercase;
+        }
+
+        /* Bagian Atas: Tanggal & Lulusan */
+        .top-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Nama Utama */
+        .main-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 45px;
+            line-height: 0.9;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        /* Bagian Bawah: Judul Portofolio */
+        .bottom-content {
+            margin-bottom: 40px;
+        }
+
+        .this-my {
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+            line-height: 0.8;
+            display: block;
+        }
+
+        .fortofolio {
+            font-family: 'Great Vibes', cursive;
+            font-size: 40px;
+            text-transform: none;
+            margin-left: 20px;
+            margin-top: -10px;
+            display: block;
+        }
+
+        /* Pill Buttons */
+        .badge-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .badge {
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 50px;
+            padding: 8px 15px;
+            font-size: 9px;
+            color: white;
+            text-align: center;
+            flex: 1;
+        }
+
+        .footer-tag {
+            text-align: center;
+            font-size: 8px;
+            margin-top: 30px;
+            letter-spacing: 2px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="slide-one">
+    <div class="top-group">
+        <div class="top-meta">
+            <div>21 JANUARI<br>2008</div>
+            <div style="text-align: right;">LULUSAN<br>2026</div>
+        </div>
+
+        <div class="main-name">
+            DILAN<br>PRATAMA
+        </div>
+    </div>
+
+    <div class="bottom-content">
+        <span class="this-my">THIS<br>MY</span>
+        <span class="fortofolio">Fortofolio</span>
+
+        <div class="badge-container">
+            <div class="badge">WEB DEVELOPER<br>(BEGINNERS)</div>
+            <div class="badge">GRAPHIC DESIGN</div>
+        </div>
+
+        <div class="footer-tag">@NOTMEOOK</div>
+    </div>
+</section>
+
+
+    <script>
+        // JavaScript untuk efek sederhana saat diklik
+        document.querySelector('.slide-one').addEventListener('click', function() {
+            console.log("Slide pertama siap dikembangkan ke slide berikutnya!");
+            // Anda bisa menambahkan fungsi scroll otomatis ke slide 2 di sini nanti
+        });
+    </script>
+
+</body>
+</html>
